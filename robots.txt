@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://southoetrowel90.github.io/wabbajack-modlist-installer-one-click-modlist/sitemap.xml
